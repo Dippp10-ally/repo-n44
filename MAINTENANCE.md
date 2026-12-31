@@ -6,4 +6,4 @@ Document supported command options
 
 ## Updated
 
-2026-12-30 01:00:07 UTC
+2026-12-31 00:44:32 UTC
